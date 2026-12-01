@@ -1,1 +1,1 @@
- [AI In Health Care](https://batool-ib.github.io/HI420/)
+ [AI In Healthcare](https://batool-ib.github.io/HI420/)
